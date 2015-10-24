@@ -74,3 +74,5 @@ end
 	</h1>
 	</div>
 <%=render "products/product_index", grid: @grid, product: OpticalDrive %>
+
+8. active admin
